@@ -6,10 +6,10 @@
 * **[File Structure](File-Structure)**
 
 ## Node Exploration
-* **[File Setup](Node-Exploration/File-Setup)**
+* **[File Setup](Node-Exploration-File-Setup)**
 
 ## Object Investigation
-* **[File Setup](Object-Investigation/File-Setup)**
+* **[File Setup](Object-Investigation-File-Setup)**
 
 ## Quiz Show
-* **[File Setup](Quiz-Show/File-Setup)**
+* **[File Setup](Quiz-Show-File-Setup)**
