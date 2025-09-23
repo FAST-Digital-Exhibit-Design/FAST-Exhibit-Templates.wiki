@@ -10,7 +10,7 @@
 
 1. Go to the [Releases page for FAST Exhibit Templates](https://github.com/FAST-Digital-Exhibit-Design/FAST-Exhibit-Templates/releases).
 
-1. Expand the **Assets** heading at the end of the most recent Release.
+1. Find the **Latest** Release and then expand the **Assets** heading at the end.
 
 1. Download the ZIP file for Node Exploration, Object Investigation, or Quiz Show.
 
