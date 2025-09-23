@@ -20,11 +20,11 @@
     
     We usually use `C:\Exhibits` with a folder per project and a subfolder for each activity.
 
-        ```
-        C:
-        └───Exhibits
-            └───FAST
-                ├───Node Exploration
-                ├───Object Investigation
-                └───Quiz Show
-        ```
+    ```
+    C:
+    └───Exhibits
+        └───FAST
+            ├───Node Exploration
+            ├───Object Investigation
+            └───Quiz Show
+    ```
