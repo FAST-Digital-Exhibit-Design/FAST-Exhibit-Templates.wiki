@@ -17,7 +17,8 @@
     ![Screenshot of External Tools settings in Preferences](images/Installation-ReleasesDownload.png)
 
 1. Unzip the file and place the extracted folder where you want to run the activity from.
-    * We usually use `C:\Exhibits` with a folder per project and a subfolder for each activity.
+    
+    We usually use `C:\Exhibits` with a folder per project and a subfolder for each activity.
 
         ```
         C:
