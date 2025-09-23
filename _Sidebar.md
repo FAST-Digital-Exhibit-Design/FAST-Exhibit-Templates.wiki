@@ -1,4 +1,4 @@
-# [FAST SDK Developer Guide](Home)
+# [FAST Template Content Skinning Guide](Home)
 
 ## Getting Started
 * **[Installation](Installation)**
