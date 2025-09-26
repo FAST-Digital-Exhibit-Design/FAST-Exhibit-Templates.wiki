@@ -7,9 +7,12 @@
 
 ## Node Exploration
 * **[File Setup](Node-Exploration-File-Setup)**
+* **[Assets](Node-Exploration-Assets)**
 
 ## Object Investigation
 * **[File Setup](Object-Investigation-File-Setup)**
+* **[Assets](Object-Investigation-Assets)**
 
 ## Quiz Show
 * **[File Setup](Quiz-Show-File-Setup)**
+* **[Assets](Quiz-Show-Assets)**

@@ -98,9 +98,9 @@
         - The `name` must exactly match the same name used in asset files.
             -  We don't recommend using spaces and suggest using `-` or `_` instead.
         - The `type` can be `text`, `image`, or `video`.
-            - The `text` type will just show the question as text.
-            - The `image` type will show an image with the question as text.
-            - The `video` type will play the video, then show an image from 
+            - The `text` type will just show the question as text, the answer options will be text.
+            - The `image` type will show an intro image before the question as text, the answer options will be images with text.
+            - The `video` type will show an intro image before playing the video, the answer options will be text. 
             the video and the question as text.
     - The `<Option>` settings define the question answer options to choose from.
         - The `name` must match the same name used in asset files.
