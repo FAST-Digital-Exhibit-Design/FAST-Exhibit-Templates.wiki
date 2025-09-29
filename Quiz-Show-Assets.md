@@ -189,7 +189,7 @@
 
 
 # Midpoint Screen
-![](images/FAST-QuizShow-MidpointScreen.png)
+![](images/FAST-QuizShow-MidPointScreen.png)
 
 ### Videos
 | Language | Base File Name | Dimensions | Description |
